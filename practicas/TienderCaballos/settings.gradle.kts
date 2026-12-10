@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Fragmentos"
+rootProject.name = "TienderCaballos"
 include(":app")
  
